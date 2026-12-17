@@ -11,7 +11,7 @@ For each payment type, availability in production in the new API means that the 
 | SEPA credit transfer               | sepa-credit-transfers          | Deprecated 2026-11-26 | corporate-sepa-credit-transfers              | Production                             |
 | Cross-border credit transfer       | cross-border-credit-transfers  | Production                         | TBA                                          | TBA                                    |
 | High-value credit transfer         | high-value-credit-transfers    | Production                         | TBA                                          | TBA                                    |
-| Danish domestic credit transfer    | dk-domestic-credit-transfers   | Production                         | corporate-dk-domestic-credit-transfers       | Sandbox                                |
+| Danish domestic credit transfer    | dk-domestic-credit-transfers   | Production                         | corporate-dk-domestic-credit-transfers       | Sandbox (from 2027-01-05)              |
 | Intra-company transfer             | intra-company-credit-transfers | Production                         | TBA                                          | TBA                                    |
 | Norwegian domestic credit transfer | no-domestic-credit-transfers   | Production                         | TBA                                          | TBA                                    |
 | Polish domestic credit transfer    | pl-domestic-credit-transfers   | Production                         | TBA                                          | TBA                                    |
