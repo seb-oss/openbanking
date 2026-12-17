@@ -24,6 +24,7 @@ Response body schema remains the same for available templates in corporate payme
 | _Not present_                  | `corporate-instant-sepa-credit-transfers`      | Changed template name          |
 | `sepa-credit-transfers`        | `corporate-sepa-credit-transfers`              | Changed template name          |
 | `se-domestic-credit-transfers` | `corporate-se-domestic-alias-credit-transfers` | Changed template name          |
+| `dk-domestic-credit-transfers` | `corporate-dk-domestic-credit-transfers`       | Changed template name          |
 ---
 <br/>
 
@@ -74,5 +75,19 @@ Response body schema remains the same for available templates in corporate payme
 | `creditorAgentBIC`       | _removed_              | Removed fields  |
 | `creditorAgentOther`     | _removed_              | Removed fields  |
 | _Not present_            | `debtorAccountMessage` | Added new field |
+---
+<br/>
+
+### GET /templates/corporate-dk-domestic-credit-transfers
+#### changes in `corporate-dk-domestic-credit-transfers` template v1 comparing to `dk-domestic-credit-transfers` template v8
+
+
+| **V8**                 | **V1**                                          | **Comments**    |
+|------------------------|-------------------------------------------------|-----------------|
+| `debtorAgentBIC`       | _removed_                                       | Removed fields  |
+| `creditorAccount.bban` | _removed_                                       | Removed fields  |
+| `creditorAgentBIC`     | _removed_                                       | Removed fields  |
+| _Not present_          | `remittanceInformationStructured.reference`     | Added new field |
+| _Not present_          | `remittanceInformationStructured.referenceType` | Added new field |
 ---
 <br/>
